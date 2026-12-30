@@ -1,0 +1,14 @@
+[
+  {"symbol":"SIM01","name":"Grid storage","category":"Energy","pace":0.115,"late":0.26,"pulse":0.10,"seed":71},
+  {"symbol":"SIM02","name":"Precision robotics","category":"Industry","pace":0.13,"late":0.12,"pulse":-0.12,"seed":105},
+  {"symbol":"SIM03","name":"Optical networks","category":"Technology","pace":0.044,"late":0.18,"pulse":0.44,"seed":5},
+  {"symbol":"SIM04","name":"Power systems","category":"Energy","pace":0.12,"late":0.1,"pulse":-0.24,"seed":17},
+  {"symbol":"SIM05","name":"Smart logistics","category":"Industry","pace":0.035,"late":0.13,"pulse":0.31,"seed":20},
+  {"symbol":"SIM06","name":"Water treatment","category":"Utilities","pace":0.06,"late":-0.08,"pulse":0.32,"seed":245},
+  {"symbol":"SIM07","name":"Satellite links","category":"Technology","pace":0.015,"late":-0.05,"pulse":0.43,"seed":122},
+  {"symbol":"SIM08","name":"Clean materials","category":"Materials","pace":0.013,"late":0.09,"pulse":-0.08,"seed":99},
+  {"symbol":"SIM09","name":"Urban transit","category":"Industry","pace":0.11,"late":-0.16,"pulse":-0.12,"seed":4},
+  {"symbol":"SIM10","name":"Digital retail","category":"Consumer","pace":-0.07,"late":-0.2,"pulse":0.29,"seed":21},
+  {"symbol":"SIM11","name":"Cloud security","category":"Technology","pace":-0.085,"late":-0.12,"pulse":0.03,"seed":320},
+  {"symbol":"SIM12","name":"Industrial metals","category":"Materials","pace":-0.09,"late":-0.16,"pulse":-0.22,"seed":47}
+]

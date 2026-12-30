@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="512" viewBox="0 0 1220 512" role="img">
+<title>How a price series becomes a classification</title>
+<rect width="1220" height="512" rx="18" fill="#0a1421"/>
+<g font-family="Arial, sans-serif">
+<text x="33" y="49" font-size="28" fill="#f1f5fc" font-weight="700">How a price series becomes a classification</text>
+<rect x="32" y="79" width="268" height="259" rx="14" fill="#112235" stroke="#35465c"/>
+<text x="49" y="117" font-size="22" fill="#f1f5fc" font-weight="700">Synthetic inputs</text>
+<text x="49" y="146" font-size="17" fill="#c2cee1" font-weight="400">Seeded observations</text>
+<path d="M49 164h234" stroke="#35465c"/>
+<rect x="50" y="186" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="68" y="196" font-size="18" fill="#f1f5fc" font-weight="400">12 market themes</text>
+<rect x="50" y="220" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="68" y="230" font-size="18" fill="#f1f5fc" font-weight="400">Two benchmarks</text>
+<rect x="50" y="254" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="68" y="264" font-size="18" fill="#f1f5fc" font-weight="400">320 daily bars each</text>
+<text x="49" y="310" font-size="17" fill="#72dfc9" font-weight="700">Same cutoff for all series</text>
+<path d="M303 208h20m-7 -7 7 7 -7 7" stroke="#7ca4c6" stroke-width="2" fill="none"/>
+<path d="M166 338v31" stroke="#7ca4c6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="328" y="79" width="268" height="259" rx="14" fill="#112235" stroke="#35465c"/>
+<text x="345" y="117" font-size="22" fill="#f1f5fc" font-weight="700">Validation</text>
+<text x="345" y="146" font-size="17" fill="#c2cee1" font-weight="400">Snapshot boundary</text>
+<path d="M345 164h234" stroke="#35465c"/>
+<rect x="346" y="186" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="364" y="196" font-size="18" fill="#f1f5fc" font-weight="400">Check price bounds</text>
+<rect x="346" y="220" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="364" y="230" font-size="18" fill="#f1f5fc" font-weight="400">Match session dates</text>
+<rect x="346" y="254" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="364" y="264" font-size="18" fill="#f1f5fc" font-weight="400">Reject duplicate IDs</text>
+<text x="345" y="310" font-size="17" fill="#72dfc9" font-weight="700">Stop on a data gap</text>
+<path d="M599 208h20m-7 -7 7 7 -7 7" stroke="#7ca4c6" stroke-width="2" fill="none"/>
+<path d="M462 338v31" stroke="#7ca4c6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="624" y="79" width="268" height="259" rx="14" fill="#112235" stroke="#35465c"/>
+<text x="641" y="117" font-size="22" fill="#f1f5fc" font-weight="700">Analytics</text>
+<text x="641" y="146" font-size="17" fill="#c2cee1" font-weight="400">Independent measures</text>
+<path d="M641 164h234" stroke="#35465c"/>
+<rect x="642" y="186" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="660" y="196" font-size="18" fill="#f1f5fc" font-weight="400">Trend and structure</text>
+<rect x="642" y="220" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="660" y="230" font-size="18" fill="#f1f5fc" font-weight="400">Five return windows</text>
+<rect x="642" y="254" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="660" y="264" font-size="18" fill="#f1f5fc" font-weight="400">Relative acceleration</text>
+<text x="641" y="310" font-size="17" fill="#72dfc9" font-weight="700">Rank the full universe</text>
+<path d="M895 208h20m-7 -7 7 7 -7 7" stroke="#7ca4c6" stroke-width="2" fill="none"/>
+<path d="M758 338v31" stroke="#7ca4c6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="920" y="79" width="268" height="259" rx="14" fill="#112235" stroke="#35465c"/>
+<text x="937" y="117" font-size="22" fill="#f1f5fc" font-weight="700">Explorer</text>
+<text x="937" y="146" font-size="17" fill="#c2cee1" font-weight="400">Fixed comparison group</text>
+<path d="M937 164h234" stroke="#35465c"/>
+<rect x="938" y="186" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="956" y="196" font-size="18" fill="#f1f5fc" font-weight="400">Filter categories</text>
+<rect x="938" y="220" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="956" y="230" font-size="18" fill="#f1f5fc" font-weight="400">Inspect score inputs</text>
+<rect x="938" y="254" width="8" height="8" rx="2" fill="#7ca4c6"/>
+<text x="956" y="264" font-size="18" fill="#f1f5fc" font-weight="400">Compare chart windows</text>
+<text x="937" y="310" font-size="17" fill="#72dfc9" font-weight="700">Export visible rows</text>
+<path d="M1054 338v31" stroke="#7ca4c6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="32" y="369" width="1156" height="115" rx="14" fill="#123b3c" stroke="#123b3c"/>
+<text x="54" y="410" font-size="22" fill="#65efd1" font-weight="700">Classification  /  Established, emerging or watch</text>
+<text x="54" y="448" font-size="19" fill="#ecf2ff" font-weight="400">The model scores each theme once. Changing a filter or a chart window leaves the underlying classification intact.</text>
+</g></svg>

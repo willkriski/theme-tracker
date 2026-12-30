@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Theme Tracker · Market leadership</title>
+  <style>/* style */</style>
+</head>
+<body>
+  <header class="row">
+    <div class="logo"><svg width="38" height="34" viewBox="0 0 38 34" aria-hidden="true">
+      <path d="M1 26 13 4H21L9 26Z M13 26 25 4H33L21 26Z" fill="#52e3c6"/>
+      <path d="M25 26 31 15 37 26Z" fill="#a9befc"/>
+    </svg>Theme Tracker</div>
+    <div class="tools"><span>Simulated data</span><button id="export">Export CSV</button></div>
+  </header>
+  <main>
+    <div class="row title">
+      <h1>Market leadership</h1>
+      <span id="dates"></span>
+    </div>
+    <div id="filters" role="group" aria-label="Filter classification"></div>
+    <div class="layout">
+      <section class="board panel" aria-label="Theme rankings">
+        <div class="row sub"><h2>Theme rankings</h2><span id="count"></span></div>
+        <div id="horizons" role="group" aria-label="Return column on small screens">
+          <button data-horizon="oneW">1W</button><button data-horizon="oneM">1M</button>
+          <button data-horizon="threeM">3M</button><button data-horizon="sixM">6M</button>
+          <button data-horizon="oneY">1Y</button>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead><tr>
+              <th><button data-sort="name">Theme</button></th>
+              <th><button data-sort="score">Score</button></th>
+              <th><button data-sort="oneW">1W</button></th>
+              <th><button data-sort="oneM">1M</button></th>
+              <th><button data-sort="threeM">3M</button></th>
+              <th><button data-sort="sixM">6M</button></th>
+              <th><button data-sort="oneY">1Y</button></th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="key"><span class="established">Established</span><span class="emerging">Emerging</span><span class="watch">Watch</span></div>
+      </section>
+      <section id="detail" class="panel" aria-label="Selected theme">
+        <div class="row"><span id="category"></span><span id="lane"></span></div>
+        <h2 id="name" aria-live="polite"></h2>
+        <div class="row charthead"><b id="gain"></b><div id="ranges" role="group" aria-label="Chart range">
+          <button data-days="21">1M</button><button data-days="63">3M</button>
+          <button data-days="126">6M</button><button data-days="252">1Y</button></div>
+        </div>
+        <div id="chart"></div>
+        <div class="key benchmarks"><span>Theme</span><span>Broad index</span><span>Growth index</span></div>
+        <div class="row reason"><h3>Why this rank?</h3><span id="trend"></span></div>
+        <p id="why"></p>
+        <div id="factors"></div>
+      </section>
+    </div>
+    <footer>Fictional themes and benchmarks · All returns are simulated · Select a theme to inspect its score</footer>
+  </main>
+  <script type="module">
+    /* snapshot */
+    /* application */
+  </script>
+</body>
+</html>
